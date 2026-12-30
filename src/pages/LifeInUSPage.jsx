@@ -19,23 +19,19 @@ export default function LifeInUSPage({ onOpenModal }) {
           <span className="hero-orb hero-orb--two" />
         </div>
         <div className="hero-inner">
-          <span className="eyebrow eyebrow--gold hero-enter hero-enter--1">
-            <span className="eyebrow-dot" aria-hidden="true" />
-            Build a successful life here
-          </span>
-          <h1 className="hero-enter hero-enter--2">
+          <h1 className="hero-enter hero-enter--1">
             Nobody taught you how to
             <br className="desktop-br" /> build a successful life here.
             <br className="desktop-br" /> <em>We will.</em>
           </h1>
-          <p className="hero-copy hero-enter hero-enter--3">
+          <p className="hero-copy hero-enter hero-enter--2">
             How to build strong credit. How to save and invest early. How to
             make your education and experience from back home work for you, get
             into the right school, and land a job with better pay and a bigger
             future. We teach you and walk with you step by step, so you reach
             your goals years faster.
           </p>
-          <div className="hero-actions hero-enter hero-enter--4">
+          <div className="hero-actions hero-enter hero-enter--3">
             <a className="btn btn-gold" href="#pricing">
               <span>Try the first 2 classes for $25</span>
               <span className="btn-arrow" aria-hidden="true">

@@ -15,20 +15,16 @@ export default function BusinessPage({ onOpenModal }) {
           <span className="hero-orb hero-orb--two" />
         </div>
         <div className="hero-inner">
-          <span className="eyebrow eyebrow--gold hero-enter hero-enter--1">
-            <span className="eyebrow-dot" aria-hidden="true" />
-            Build a business that grows
-          </span>
-          <h1 className="hero-enter hero-enter--2">
+          <h1 className="hero-enter hero-enter--1">
             Stop breaking your back for a
             <br className="desktop-br" /> business that <em>doesn't grow.</em>
           </h1>
-          <p className="hero-copy hero-enter hero-enter--3">
+          <p className="hero-copy hero-enter hero-enter--2">
             Whether you own a small business or dream of starting one, this
             program is for you. Learn how to market it, price it right and build
             it so it grows and gives you the life you started it for.
           </p>
-          <div className="hero-actions hero-enter hero-enter--4">
+          <div className="hero-actions hero-enter hero-enter--3">
             <button
               className="btn btn-gold"
               type="button"

@@ -38,21 +38,17 @@ export default function EnglishPage({ onOpenModal }) {
           <span className="hero-orb hero-orb--two" />
         </div>
         <div className="hero-inner">
-          <span className="eyebrow eyebrow--gold hero-enter hero-enter--1">
-            <span className="eyebrow-dot" aria-hidden="true" />
-            Speak English with confidence
-          </span>
-          <h1 className="hero-enter hero-enter--2">
+          <h1 className="hero-enter hero-enter--1">
             Your dream is big. Don't let
             <br className="desktop-br" /> <em>English hold it back.</em>
           </h1>
-          <p className="hero-copy hero-enter hero-enter--3">
+          <p className="hero-copy hero-enter hero-enter--2">
             Maybe you understand more than you can say. You stay quiet in
             meetings, avoid phone calls, or wait for someone to speak for you.
             Not anymore. Here you won't just learn English. You'll learn to
             speak it with confidence at work, in business and in everyday life.
           </p>
-          <div className="hero-actions hero-enter hero-enter--4">
+          <div className="hero-actions hero-enter hero-enter--3">
             <a className="btn btn-gold" href="#how-it-works">
               <span>Start your first month for $25</span>
               <span className="btn-arrow" aria-hidden="true">
